@@ -1,0 +1,164 @@
+{
+  "one_dimensional_shapes": "exp(-x^2 + b*x)",
+  "b": [
+    0,
+    1,
+    3,
+    7,
+    15
+  ],
+  "effective_amplitudes": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "cases": {
+    "four_plus_one": {
+      "consequent_coefficients": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "smaller_budgets": {
+        "1": {
+          "connected_patterns": 1,
+          "inconsistent_singletons": 1
+        },
+        "2": {
+          "connected_patterns": 10,
+          "inconsistent_singletons": 10
+        },
+        "3": {
+          "connected_patterns": 126,
+          "inconsistent_singletons": 126
+        },
+        "4": {
+          "connected_patterns": 1598,
+          "inconsistent_singletons": 1598
+        }
+      },
+      "certified_minimum": 5
+    },
+    "three_plus_two": {
+      "consequent_coefficients": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "smaller_budgets": {
+        "1": {
+          "connected_patterns": 1,
+          "inconsistent_singletons": 1
+        },
+        "2": {
+          "connected_patterns": 10,
+          "inconsistent_singletons": 10
+        },
+        "3": {
+          "connected_patterns": 126,
+          "inconsistent_singletons": 126
+        },
+        "4": {
+          "connected_patterns": 1598,
+          "inconsistent_singletons": 1598
+        }
+      },
+      "certified_minimum": 5
+    },
+    "three_plus_one_plus_one": {
+      "consequent_coefficients": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1
+        ]
+      ],
+      "smaller_budgets": {
+        "1": {
+          "connected_patterns": 1,
+          "inconsistent_singletons": 1
+        },
+        "2": {
+          "connected_patterns": 10,
+          "inconsistent_singletons": 10
+        },
+        "3": {
+          "connected_patterns": 126,
+          "inconsistent_singletons": 126
+        },
+        "4": {
+          "connected_patterns": 1598,
+          "inconsistent_singletons": 1598
+        }
+      },
+      "certified_minimum": 5
+    }
+  },
+  "non_sidon_control": {
+    "teacher_b": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "smaller_b": [
+      0,
+      1
+    ],
+    "verified_two_rule_identity": true
+  }
+}

@@ -1,0 +1,2073 @@
+{
+ "environment": {
+  "python": "3.14.10",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "python_flint": "0.9.0",
+  "platform": "Linux-5.15.0-203-generic-x86_64-with-glibc2.35",
+  "host": "ser8909098625",
+  "cpu_count": 8,
+  "utc": "2026-11-20T11:35:08Z"
+ },
+ "rows": [
+  {
+   "case": "uiuc_01_ancf_9x5_0884od_4018",
+   "method": "forward_teacher",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3581282971291297647621861996018894791485264951715922806463/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.2744203198138697,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.2735964946596952,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "1853040050545192179599827411563831949078835169070674884837/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.3318621515656035,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 2.7974382090524754,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "2215225423891566024966680280577666607087409327508183029997/50216813883093446110686315385661331328818843555712276103168",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.3318621515656035,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 2.7974382090524754,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    }
+   },
+   "seconds": 1.7821580129675567
+  },
+  {
+   "case": "uiuc_01_ancf_9x5_0884od_4018",
+   "method": "backward_teacher",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3863942841529271638877397465263425734451779705435306757783/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.2744203198138698,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.4203786829859875,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "1860212236260709125693671502258150249579559101892717274711/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.3318621242988687,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.5622357582756692,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "2443929002300792078247418731213706141640372415440451726411/50216813883093446110686315385661331328818843555712276103168",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.37445603960516916,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.9607782255386519,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    }
+   },
+   "seconds": 1.3159980090567842
+  },
+  {
+   "case": "uiuc_01_ancf_9x5_0884od_4018",
+   "method": "merge",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "2000260769730701209573594037987358144021636631292336069847/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.30823551506190805,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.4050570201670458,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "948114936418301050171774768474373060044460648842923707513/50216813883093446110686315385661331328818843555712276103168",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.30823551506190805,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.4050570201670458,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "4848916507557746982656445667799974114990264643471161822141/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.4259717283770835,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.233942911882769,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    }
+   },
+   "seconds": 1.5210601600119844
+  },
+  {
+   "case": "uiuc_01_ancf_9x5_0884od_4018",
+   "method": "forward_pool",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "1985452014825214211879284711888551488571030605425388666323/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.20709890908873604,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 6.810775091828854,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "3451292981225707572645064418338504188675377418526275248937/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.2544119920523517,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 5.958988391321973,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "2471282333392574370394148266118633758605041640819186701199/50216813883093446110686315385661331328818843555712276103168",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.2544119920523517,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 5.958988391321973,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    }
+   },
+   "seconds": 2.394157981965691
+  },
+  {
+   "case": "uiuc_01_ancf_9x5_0884od_4018",
+   "method": "svd_rank",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "SAMPLED_ONLY",
+     "rules": 5,
+     "sampled_error": 0.0004083392467246205,
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "SAMPLED_ONLY",
+     "rules": 4,
+     "sampled_error": 0.010002551780257829,
+     "excess_over_certified_minimum": 1
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "SAMPLED_ONLY",
+     "rules": 4,
+     "sampled_error": 0.010002551780257829,
+     "excess_over_certified_minimum": 1
+    }
+   },
+   "seconds": 0.016673108912073076
+  },
+  {
+   "case": "uiuc_02_ancf_9x5_0885od_5031",
+   "method": "forward_teacher",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 4,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3881278324756104844684432179010493367483358791829028409515/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.2744203198138697,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 2.112677181083214,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3079321371848592612024296804740707682271003047526118868941/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.2744203198138697,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 2.112677181083214,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "551818870138040627992734137078377264260808425144581534143/12554203470773361527671578846415332832204710888928069025792",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.2744203198138697,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 2.112677181083214,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    }
+   },
+   "seconds": 2.3814389819744974
+  },
+  {
+   "case": "uiuc_02_ancf_9x5_0885od_5031",
+   "method": "backward_teacher",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 4,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3881278324756104844684432179010493367483358791829028409515/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.2744203198138697,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 2.112677181083214,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3079321371848592612024296804740707682271003047526118868941/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.2744203198138697,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 2.112677181083214,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "1206756191028214493700411262468342977639700261387976176817/25108406941546723055343157692830665664409421777856138051584",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.3318621242988687,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.771187219274209,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    }
+   },
+   "seconds": 2.2670745549257845
+  },
+  {
+   "case": "uiuc_02_ancf_9x5_0885od_5031",
+   "method": "merge",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 4,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "1375918638899465061734253839009038434059321686372896669829/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.30823551506190805,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.3603935633708892,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3794953872775071163131527689997872861237511853366290143653/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.30823551506190805,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.3603935633708892,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "4742126822261752022801865809520533040190032995373956201277/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.30823551506190805,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.3603935633708892,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    }
+   },
+   "seconds": 2.1507904990576208
+  },
+  {
+   "case": "uiuc_01_ancf_9x5_0884od_4018",
+   "method": "merge_tuned",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "104671912300023257274625046506204496691657263076131482859/12554203470773361527671578846415332832204710888928069025792",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.39879062104772495,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 1.055500246236515,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "480004928201406193986036070032692473773957082783219719709/25108406941546723055343157692830665664409421777856138051584",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.39879062104772495,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 1.055500246236515,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "541445026516504760957725183831285333599081379249577918431/12554203470773361527671578846415332832204710888928069025792",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.39879062104772495,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 1.055500246236515,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    }
+   },
+   "seconds": 8.282098300056532
+  },
+  {
+   "case": "uiuc_02_ancf_9x5_0885od_5031",
+   "method": "forward_pool",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 4,
+     "status": "CERTIFIED",
+     "rules": 7,
+     "certified_upper": "3981768531904910841116994930844067937489173938545279804031/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 7,
+      "min_peak_normalized_firing": 0.1807075735253212,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 10.523284368853076,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 4
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 6,
+     "certified_upper": "3652081362617540269919361490737486169956016512301034748257/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 6,
+      "min_peak_normalized_firing": 0.20569486345878685,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 4.998075836741675,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 3
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 6,
+     "certified_upper": "2421787059639270033281726979204770743118158505784400822715/50216813883093446110686315385661331328818843555712276103168",
+     "indicators": {
+      "rules": 6,
+      "min_peak_normalized_firing": 0.20569486345878685,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 4.998075836741675,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 3
+    }
+   },
+   "seconds": 4.440474571078084
+  },
+  {
+   "case": "uiuc_02_ancf_9x5_0885od_5031",
+   "method": "svd_rank",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 4,
+     "status": "SAMPLED_ONLY",
+     "rules": 5,
+     "sampled_error": 0.0002848090976694806,
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "SAMPLED_ONLY",
+     "rules": 5,
+     "sampled_error": 0.0002848090976694806,
+     "excess_over_certified_minimum": 2
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "SAMPLED_ONLY",
+     "rules": 4,
+     "sampled_error": 0.042609433387168494,
+     "excess_over_certified_minimum": 1
+    }
+   },
+   "seconds": 0.01330703403800726
+  },
+  {
+   "case": "uiuc_03_ancf_9x5_0887od_6010",
+   "method": "backward_teacher",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "5377527344143234435184874799989370302913471695230919776167/803469022129495137770981046170581301261101496891396417650688",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.33308555305860804,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.1987443443013457,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3840701186338037254286429976487545362713298509777415987047/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.33308555305860804,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.1987443443013457,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "572385511058007364864807419430620018017509243198518652645/12554203470773361527671578846415332832204710888928069025792",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.35553639972071027,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.2761466612510963,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    }
+   },
+   "seconds": 1.7222437859745696
+  },
+  {
+   "case": "uiuc_03_ancf_9x5_0887od_6010",
+   "method": "forward_teacher",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3790477363213106149957794458023229572173589965676202231343/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.2744203198138697,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.5734087366396237,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3620137950168696620497080544685711821196110671407323084363/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.2744203198138697,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.5734087366396237,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "2283388079579970394826031842586070766585488526043277433357/50216813883093446110686315385661331328818843555712276103168",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.2744203198138697,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.5734087366396237,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    }
+   },
+   "seconds": 2.431851738016121
+  },
+  {
+   "case": "uiuc_02_ancf_9x5_0885od_5031",
+   "method": "merge_tuned",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 4,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "4001881354253476225155206531692723242059646940621732972005/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.2907866555065336,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 1.2390109580369817,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "209303836226416011480813737768987783321036799781087586601/12554203470773361527671578846415332832204710888928069025792",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.2907866555065336,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 1.2390109580369817,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "5006005987252771816705776520076267918270339940494127351907/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.2907866555065336,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 1.2390109580369817,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    }
+   },
+   "seconds": 8.227605268009938
+  },
+  {
+   "case": "uiuc_03_ancf_9x5_0887od_6010",
+   "method": "forward_pool",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 7,
+     "certified_upper": "1976329345194075783175437135387411232044749701692576108323/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 7,
+      "min_peak_normalized_firing": 0.1807075735253212,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 7.829553951233942,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 4
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 6,
+     "certified_upper": "242261846709995206419907472077176059320057327892657451289/12554203470773361527671578846415332832204710888928069025792",
+     "indicators": {
+      "rules": 6,
+      "min_peak_normalized_firing": 0.20569486345878685,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 4.16799430514111,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 3
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 6,
+     "certified_upper": "2372588324205723947106767943527932360556863307456488792185/50216813883093446110686315385661331328818843555712276103168",
+     "indicators": {
+      "rules": 6,
+      "min_peak_normalized_firing": 0.20569486345878685,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 4.16799430514111,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 3
+    }
+   },
+   "seconds": 4.684670816990547
+  },
+  {
+   "case": "uiuc_03_ancf_9x5_0887od_6010",
+   "method": "merge",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3966838624173626881107611246264195550532878087271569010309/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.30823551506190805,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.1672250738466323,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3966838624173626881107611246264195550532878087271569010309/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.30823551506190805,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.1672250738466323,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "4482391370874138361503474205510846926373312689901519688619/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.30823551506190805,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.1672250738466323,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    }
+   },
+   "seconds": 2.0859492470044643
+  },
+  {
+   "case": "uiuc_03_ancf_9x5_0887od_6010",
+   "method": "svd_rank",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "SAMPLED_ONLY",
+     "rules": 5,
+     "sampled_error": 0.0013441498503965477,
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "SAMPLED_ONLY",
+     "rules": 5,
+     "sampled_error": 0.0013441498503965477,
+     "excess_over_certified_minimum": 2
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "SAMPLED_ONLY",
+     "rules": 5,
+     "sampled_error": 0.0013441498503965477,
+     "excess_over_certified_minimum": 2
+    }
+   },
+   "seconds": 0.014103882014751434
+  },
+  {
+   "case": "uiuc_04_apc29ff_9x5_kt1026_4007",
+   "method": "forward_teacher",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 4,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3969214190578952569381459944114195075313158897392206727857/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.2744203198138697,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.599401140363441,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "5455364803913465829409416866054378451884658034554895114755/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.2744203198138697,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.599401140363441,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "606956737338566118603512601302398062800129975077597673227/12554203470773361527671578846415332832204710888928069025792",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.3318621515656035,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 0.6217143067731565,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    }
+   },
+   "seconds": 2.2563696530414745
+  },
+  {
+   "case": "uiuc_04_apc29ff_9x5_kt1026_4007",
+   "method": "backward_teacher",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 4,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "1675356221917369514393258939413553455517956884430263441185/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.3330855530586081,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.3333860193550064,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "990351218252439793149589172279679124816020632422173018579/50216813883093446110686315385661331328818843555712276103168",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.3330855530586081,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.3333860193550064,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "762084337287624819532864642240999402957379279083641745997/25108406941546723055343157692830665664409421777856138051584",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.3330855530586081,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.3333860193550064,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    }
+   },
+   "seconds": 1.7370326180243865
+  },
+  {
+   "case": "uiuc_03_ancf_9x5_0887od_6010",
+   "method": "merge_tuned",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "2006763645272750339018003745074414842866801048304367882417/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.4812384937000123,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.009459074675296,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "918692892517495536045655525637049220627537961031407475863/50216813883093446110686315385661331328818843555712276103168",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.4812384937000123,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.009459074675296,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "1032040205145862149671974015152793603232288498633213035997/25108406941546723055343157692830665664409421777856138051584",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.4812384937000123,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.009459074675296,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    }
+   },
+   "seconds": 8.278929024003446
+  },
+  {
+   "case": "uiuc_04_apc29ff_9x5_kt1026_4007",
+   "method": "forward_pool",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 4,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3938131457181121335492856279973194757910179981496639999483/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.22823655676293417,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 2.0045175831467668,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "951963909334473396424884572709642865723338872470180004349/50216813883093446110686315385661331328818843555712276103168",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.28921596085889656,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 1.1032697338487991,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "2502981023353387110258954974263325006398473390294792716553/50216813883093446110686315385661331328818843555712276103168",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.28921596085889656,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 1.1032697338487991,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    }
+   },
+   "seconds": 2.4294208670035005
+  },
+  {
+   "case": "uiuc_04_apc29ff_9x5_kt1026_4007",
+   "method": "merge",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 4,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3558048771534555380712821011773246321205097873713261238217/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.30823551506190805,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 0.812728580934014,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "4214705554113344094814058368603116945366238885815324850271/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.30823551506190805,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 0.812728580934014,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "763540131617810471016140790153303908339917243556882887087/25108406941546723055343157692830665664409421777856138051584",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.30823551506190805,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 0.812728580934014,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    }
+   },
+   "seconds": 2.124379148008302
+  },
+  {
+   "case": "uiuc_04_apc29ff_9x5_kt1026_4007",
+   "method": "svd_rank",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 4,
+     "status": "SAMPLED_ONLY",
+     "rules": 5,
+     "sampled_error": 0.00038587350966157175,
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "SAMPLED_ONLY",
+     "rules": 5,
+     "sampled_error": 0.00038587350966157175,
+     "excess_over_certified_minimum": 2
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "SAMPLED_ONLY",
+     "rules": 5,
+     "sampled_error": 0.00038587350966157175,
+     "excess_over_certified_minimum": 2
+    }
+   },
+   "seconds": 0.01411670702509582
+  },
+  {
+   "case": "uiuc_05_apc29ff_9x5_kt1029_6014",
+   "method": "forward_teacher",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3996283976637292588237128203427142319548842678388427303857/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.2744203198138697,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.127205945012508,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "1708613648487954489441100615133988677674514605598246811367/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.3318621515656035,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.0523065888840453,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    },
+    "0.05": {
+     "certified_free_minimum": 2,
+     "fixed_dictionary_minimum": 2,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "73332511429190430059432255932318182455381672043882046735/1569275433846670190958947355801916604025588861116008628224",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.3318621515656035,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.0523065888840453,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    }
+   },
+   "seconds": 1.8852220670087263
+  },
+  {
+   "case": "uiuc_05_apc29ff_9x5_kt1029_6014",
+   "method": "backward_teacher",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "1859063081803232118174001091104678866680540249952393474305/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.2744203198138698,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.0902294164612465,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "1798451980995391126700319471245467214857758419714065566671/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.3555364308847613,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 0.9926058908158407,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    },
+    "0.05": {
+     "certified_free_minimum": 2,
+     "fixed_dictionary_minimum": 2,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "440342007675499172159471217200494313219457173455841356277/12554203470773361527671578846415332832204710888928069025792",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.3555364308847613,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 0.9926058908158407,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    }
+   },
+   "seconds": 1.7755585260456428
+  },
+  {
+   "case": "uiuc_04_apc29ff_9x5_kt1026_4007",
+   "method": "merge_tuned",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 4,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "6136976207944906325334231640909719155408399055827475518681/1606938044258990275541962092341162602522202993782792835301376",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.15607519992714167,
+      "rules_never_dominant": 2,
+      "max_consequent_over_frozen_bound": 1.383267570181107,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "922832041023907263729320747625368432564975301992330930489/50216813883093446110686315385661331328818843555712276103168",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.1072217112507198,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 14.15525477266615,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "2312705838474085610398967639590440440008176991330739498391/50216813883093446110686315385661331328818843555712276103168",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.1072217112507198,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 14.15525477266615,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    }
+   },
+   "seconds": 12.402841245057061
+  },
+  {
+   "case": "uiuc_05_apc29ff_9x5_kt1029_6014",
+   "method": "forward_pool",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3980616034757546700536375228414423152921479602251620749537/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.24170866567277063,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 43.91988908857569,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "3589451881659433515210637609478049503522297306086926567697/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.291516665055004,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 6.543835861408455,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    },
+    "0.05": {
+     "certified_free_minimum": 2,
+     "fixed_dictionary_minimum": 2,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "4366272753273715012367672804069216351384277643012335154937/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.386520586479326,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.306704454021632,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    }
+   },
+   "seconds": 3.2859502560459077
+  },
+  {
+   "case": "uiuc_05_apc29ff_9x5_kt1029_6014",
+   "method": "merge",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3468289546426891038347497465114432893540633649996903877227/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.30823551506190805,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.0716609313156749,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3468289546426891038347497465114432893540633649996903877227/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.30823551506190805,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.0716609313156749,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.05": {
+     "certified_free_minimum": 2,
+     "fixed_dictionary_minimum": 2,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "4138632686916262079159134304845085099700774447161788582895/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.4259717283770835,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 0.9907028140197089,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    }
+   },
+   "seconds": 1.9360173599561676
+  },
+  {
+   "case": "uiuc_05_apc29ff_9x5_kt1029_6014",
+   "method": "merge_tuned",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "3349100035682704371869263913796322929433082557003064034349/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.3284328829254074,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 0.914096608853235,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "3349100035682704371869263913796322929433082557003064034349/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.3284328829254074,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 0.914096608853235,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.05": {
+     "certified_free_minimum": 2,
+     "fixed_dictionary_minimum": 2,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "4997456094057252440728748939905950532528839369335378888459/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.3284328829254074,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 0.914096608853235,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    }
+   },
+   "seconds": 7.640736580011435
+  },
+  {
+   "case": "uiuc_05_apc29ff_9x5_kt1029_6014",
+   "method": "svd_rank",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "SAMPLED_ONLY",
+     "rules": 5,
+     "sampled_error": 0.00019120779293940737,
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "SAMPLED_ONLY",
+     "rules": 5,
+     "sampled_error": 0.00019120779293940737,
+     "excess_over_certified_minimum": 2
+    },
+    "0.05": {
+     "certified_free_minimum": 2,
+     "fixed_dictionary_minimum": 2,
+     "status": "SAMPLED_ONLY",
+     "rules": 4,
+     "sampled_error": 0.02157267334914506,
+     "excess_over_certified_minimum": 2
+    }
+   },
+   "seconds": 0.013598861987702549
+  },
+  {
+   "case": "uiuc_06_apc29ff_9x5_kt1031_6917",
+   "method": "forward_teacher",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "554585118478505073624047619091188942089158102782107609137/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.2744203198138697,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.298833530237465,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "1985816072132094438015226512169538635328933519490138110953/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.3318621515656035,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.2745897480558794,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "4899037254038651668062043970894293775288814129971978991245/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.3318621515656035,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.2745897480558794,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    }
+   },
+   "seconds": 1.4022668750258163
+  },
+  {
+   "case": "uiuc_06_apc29ff_9x5_kt1031_6917",
+   "method": "backward_teacher",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "488453171522498350161134469228864209364608495276983055827/50216813883093446110686315385661331328818843555712276103168",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.3330855530586081,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.1449340922180942,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "2005076791037302616533353202948136931585107197321637911259/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.40736064602242483,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.241399578679459,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "2254620917957572950285395413882027005943100877458433875025/50216813883093446110686315385661331328818843555712276103168",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.40736064602242483,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.241399578679459,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    }
+   },
+   "seconds": 1.5713776000775397
+  },
+  {
+   "case": "uiuc_06_apc29ff_9x5_kt1031_6917",
+   "method": "forward_pool",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "995609870984887474741207176485795069174128427846302729719/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.2988236046149856,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 8.995177698102482,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "3850269496781266095709815415203281119999124875264735063979/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.2988236046149856,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 8.995177698102482,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "4484609078097338206890768736610097181415283953374670955215/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.37753236563877823,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 2.6410674208856473,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    }
+   },
+   "seconds": 2.4753345070639625
+  },
+  {
+   "case": "uiuc_06_apc29ff_9x5_kt1031_6917",
+   "method": "merge",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "3530413336145796711897614000444432134215174387078419521199/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.30823551506190805,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.1056294655562042,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 5,
+     "certified_upper": "1970050928125357013658254197309731246613574347481669314355/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.30823551506190805,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.1056294655562042,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 2
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "545260755959595171823025856398571577939950844421161746011/12554203470773361527671578846415332832204710888928069025792",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.4259717283770835,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.2340300756668596,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    }
+   },
+   "seconds": 1.6853829710744321
+  },
+  {
+   "case": "uiuc_06_apc29ff_9x5_kt1031_6917",
+   "method": "merge_tuned",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "3781299721236208992670333839822298165387211809236285993843/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.1868974627589364,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 1.7747401472846236,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "5790339231299830906301793138405391571211579012537368829579/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.1868974627589364,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 1.7747401472846236,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "5790339231299830906301793138405391571211579012537368829579/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.1868974627589364,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 1.7747401472846236,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    }
+   },
+   "seconds": 7.9718296059872955
+  },
+  {
+   "case": "uiuc_01_ancf_9x5_0884od_4018",
+   "method": "l2_free",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "1812536312765242468366343686632805439962129774188047510029/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.004970417776747555,
+      "rules_never_dominant": 2,
+      "max_consequent_over_frozen_bound": 37.55880981218951,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "3268025900590541162901897532421298197061419916516645414177/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.004970417776747555,
+      "rules_never_dominant": 2,
+      "max_consequent_over_frozen_bound": 37.55880981218951,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "4429543280903727070554515925358529330848780525901273091253/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.004970417776747555,
+      "rules_never_dominant": 2,
+      "max_consequent_over_frozen_bound": 37.55880981218951,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    }
+   },
+   "seconds": 118.47629711299669
+  },
+  {
+   "case": "uiuc_02_ancf_9x5_0885od_5031",
+   "method": "l2_free",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 4,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "4001881318906687656905601716434145149568028617452435820043/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.29078670802923334,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 1.2390109585162328,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "3348861265067418960141363733222967539863157687082245097027/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.29078670802923334,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 1.2390109585162328,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "5006005921122787844233624077743180717434574265687961122625/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.29078670802923334,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 1.2390109585162328,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    }
+   },
+   "seconds": 114.06055792910047
+  },
+  {
+   "case": "uiuc_06_apc29ff_9x5_kt1031_6917",
+   "method": "svd_rank",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "SAMPLED_ONLY",
+     "rules": 5,
+     "sampled_error": 0.00045541426607864643,
+     "excess_over_certified_minimum": 2
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "SAMPLED_ONLY",
+     "rules": 4,
+     "sampled_error": 0.014511427932447973,
+     "excess_over_certified_minimum": 1
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "SAMPLED_ONLY",
+     "rules": 4,
+     "sampled_error": 0.014511427932447973,
+     "excess_over_certified_minimum": 1
+    }
+   },
+   "seconds": 0.015044169034808874
+  },
+  {
+   "case": "uiuc_03_ancf_9x5_0887od_6010",
+   "method": "l2_free",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "3882990400591233686062223014244495982403247718636905630559/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.3585305191637461,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 0.9856249041936891,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "3995630685336957144370931142228393164943384048872672770951/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.3585305191637461,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 0.9856249041936891,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "2371892211154778487735204195811448698793080064521135987429/50216813883093446110686315385661331328818843555712276103168",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.3585305191637461,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 0.9856249041936891,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    }
+   },
+   "seconds": 113.98902758397162
+  },
+  {
+   "case": "uiuc_04_apc29ff_9x5_kt1026_4007",
+   "method": "l2_free",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 4,
+     "status": "CERTIFIED",
+     "rules": 4,
+     "certified_upper": "3867548420261045645058098290570499843643100375750666000233/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.0016803279444771938,
+      "rules_never_dominant": 3,
+      "max_consequent_over_frozen_bound": 33.57034902446086,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "463842845822033293569605802698222322428976024340267071575/25108406941546723055343157692830665664409421777856138051584",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.06752476955115637,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 24.075046851633836,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "615033021132424009103964790821629276496692137006457579841/12554203470773361527671578846415332832204710888928069025792",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.06752476955115637,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 24.075046851633836,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    }
+   },
+   "seconds": 133.2356369269546
+  },
+  {
+   "case": "uiuc_05_apc29ff_9x5_kt1029_6014",
+   "method": "l2_free",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "2006319722220742275025566135851115852833043848577348255761/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.1602208110655245,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 3.1246750123749574,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "3917301144444249893214541540193642490981149515162385586353/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.1602208110655245,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 3.1246750123749574,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.05": {
+     "certified_free_minimum": 2,
+     "fixed_dictionary_minimum": 2,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "4915378576903656909226644381695978978859949168621411609409/100433627766186892221372630771322662657637687111424552206336",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.1602208110655245,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 3.1246750123749574,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 1
+    }
+   },
+   "seconds": 126.625626691035
+  },
+  {
+   "case": "uiuc_06_apc29ff_9x5_kt1031_6917",
+   "method": "l2_free",
+   "tolerances": {
+    "0.01": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "1890652556986628065221135769890689467877509244935862126077/200867255532373784442745261542645325315275374222849104412672",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.1868974606631554,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 1.774743750741211,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.02": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "5790349464484097505617820548169548894806731201618871697661/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.1868974606631554,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 1.774743750741211,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    },
+    "0.05": {
+     "certified_free_minimum": 3,
+     "fixed_dictionary_minimum": 3,
+     "status": "CERTIFIED",
+     "rules": 3,
+     "certified_upper": "5790349464484097505617820548169548894806731201618871697661/401734511064747568885490523085290650630550748445698208825344",
+     "indicators": {
+      "rules": 3,
+      "min_peak_normalized_firing": 0.1868974606631554,
+      "rules_never_dominant": 1,
+      "max_consequent_over_frozen_bound": 1.774743750741211,
+      "centers_outside_domain": 0
+     },
+     "excess_over_certified_minimum": 0
+    }
+   },
+   "seconds": 126.02551212708931
+  }
+ ],
+ "failures": {}
+}

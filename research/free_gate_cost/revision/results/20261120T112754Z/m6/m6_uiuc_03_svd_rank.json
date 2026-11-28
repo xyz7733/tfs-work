@@ -1,0 +1,57 @@
+{
+ "case": "uiuc_03_ancf_9x5_0887od_6010",
+ "method": "svd_rank",
+ "sampled_error_by_rules": [
+  {
+   "rules": 1,
+   "sup": 1.6314061346643234
+  },
+  {
+   "rules": 2,
+   "sup": 0.2505132907304386
+  },
+  {
+   "rules": 3,
+   "sup": 0.2906717724879684
+  },
+  {
+   "rules": 4,
+   "sup": 0.05453808586656095
+  },
+  {
+   "rules": 5,
+   "sup": 0.0013441498503965477
+  },
+  {
+   "rules": 6,
+   "sup": 5.1514348342607263e-14
+  }
+ ],
+ "tolerances": {
+  "0.01": {
+   "certified_free_minimum": 3,
+   "fixed_dictionary_minimum": 3,
+   "status": "SAMPLED_ONLY",
+   "rules": 5,
+   "sampled_error": 0.0013441498503965477,
+   "excess_over_certified_minimum": 2
+  },
+  "0.02": {
+   "certified_free_minimum": 3,
+   "fixed_dictionary_minimum": 3,
+   "status": "SAMPLED_ONLY",
+   "rules": 5,
+   "sampled_error": 0.0013441498503965477,
+   "excess_over_certified_minimum": 2
+  },
+  "0.05": {
+   "certified_free_minimum": 3,
+   "fixed_dictionary_minimum": 3,
+   "status": "SAMPLED_ONLY",
+   "rules": 5,
+   "sampled_error": 0.0013441498503965477,
+   "excess_over_certified_minimum": 2
+  }
+ },
+ "seconds": 0.014103882014751434
+}

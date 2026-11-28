@@ -1,0 +1,38 @@
+{
+  "full_evaluation_archive_sha256": {
+    "ance_8.5x6.json": "a3e8a076205a892420e86c02defec62944ed8008c351d9c981754c7ec88a3d54",
+    "ance_8.5x7.json": "c35fb318a6ba61e4c3df2a845cf3ee4fc74e1df193d0956b108bb05cb5b6abeb",
+    "ancf_10x5.json": "7b375708c6f957a9b1c4906844125b01cb2d438ba0113f4383cd4bb8d0caeef0",
+    "ancf_9x4.json": "a7547055e11dd6e30e4c0c65613e6e20f7efbc5334b4487cc4a12e1c1c47a09f",
+    "apce_10x5.json": "e961c58af7a0dbc2d646399498e4f02f6733ed8bed2fa3dca03ee9c2076acb84",
+    "apce_14x10.json": "d62f1c50b10362d315e6bce3a8d0452b8280f524820f7a99158c8e6d7cadb62f",
+    "apce_21x13.json": "ff93ac5cbc4bf53179e07dfd09e6ccbf6a181511f4ee91361f24d3ba977efdb6",
+    "apcsf_11x7.json": "dead97d0e8ebfed4a0e165c6730384e64c6b0e3802523014985e804900f8fda2",
+    "apcsf_9x7.5.json": "31e95576fa7e20277b45252d0bdca2dc1d8546bba98a892a0093648760109a53",
+    "apcsp_11x4.json": "aafb029ae1c2e8616761c3dfac8deb0e9de1f81afe3055e520072f21de6b9e8a",
+    "apcsp_14x13.json": "9d7774890ef941cef3786bd15e132e2ff11d69663ac569a30c53d008cc1f5eff",
+    "apcsp_7x9.json": "4d8d801f98a7dcb60fea14e948684b56a3f1e79b3be21e11da17b4490f844685",
+    "apcsp_8x9.json": "86491c0d610f82cb76aa0f7315cb55f0010716b21928dfdb887223e7f92bb133",
+    "apcsp_9x6.json": "3ce54ca43fd2a2cd0ac353b45863fffb4d101436cdd15b2dfe9ac78488c099d0",
+    "apcsp_9x8.json": "7e40fec99a8ff1ed0574eace58d7a4464e2cd8fd9d9ec25fdc2a2dbd00115ca3",
+    "da4022_5x3.75_3b.json": "7d5ed1944dbd1f5c3dc1a9c97155d2510d4fd819fb023ebf989eb0dbf2a17128",
+    "grcp_10x8.json": "9cee441283286561ff87d6e512709bf518e175abf0af544c14a5521cc6b202e6",
+    "grcp_11x8.json": "8ffc1b79641796a013dbdabb6277fb472cd5bb9d72f7c5202af2055862ac6150",
+    "grcp_9x4.json": "9f63313ea873600c1cc47b235c30a8b9ba3543914dd5ad8fefb1284bb51c8af7",
+    "grcsp_10x6.json": "ba650a44255259a0002a8d0571a1cc5abb39964a83c75456c239347c7d4cd99d",
+    "grsn_9x5.json": "8da8df66aed5ea06d3aa3a07a300b24ca1cad6c4d5df63d624a38ef807a65114",
+    "grsn_9x6.json": "12f7bfeb49c9e8e1eecbd5ce354abf4b7c03baff0887f04b8bf77eced5a9cdcd",
+    "gwsdd_4x4.json": "1db38d078fbd1e138c742792dd3fbac1064cc435050b1d5381bd6fa94271353e",
+    "kavfk_11x6.json": "f1b60be4d6b2f2e2f17c2076342508cb7040caf30251639adae72f1ad0840082",
+    "kavfk_11x7.75.json": "cd53108527610434ac421db88eaff50d3bd8688e2b0b0e17e215af120b033924",
+    "kyosho_11x9.json": "e0fa236e3f92dc06dae6f8b8a8f477a6584cdc2bf32340d1d16eaa32bb677c5c",
+    "magf_8x4.json": "1df9c97cfbab424550ebc136622abb9404c9ff38c2933c5c424c8f06963f6a97",
+    "mas_10x5.json": "cff728a9a8b4bdf0ce7e998136502268d8e180e7ae65511dea0d619668b03ac2",
+    "nr640_5_15deg.json": "d9939976b9579909c7dde5899636453e5f7b7e714fbdac396f7c5657c346bf4a",
+    "nr640_9_15deg_4b.json": "d0183ad18a677f40e3de44f0d6345d76c84c897758a10b3a907d3e6382b6fd3b"
+  },
+  "full_report_input_digests": {
+    "exact_results.json": "2f3d6fbdbdb7de1873c7cf370265c60c85ef18b67bdfc89e6fb02d9bde529575",
+    "rigidity_results.json": "9211ab9a5ef841c2fffcf9c4b1e11170a70574bc58e95ccf863cb669091cef10"
+  }
+}

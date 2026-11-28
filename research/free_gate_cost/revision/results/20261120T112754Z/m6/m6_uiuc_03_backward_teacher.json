@@ -1,0 +1,375 @@
+{
+ "case": "uiuc_03_ancf_9x5_0887od_6010",
+ "method": "backward_teacher",
+ "sampled_error_by_rules": [
+  {
+   "rules": 1,
+   "sup": 2.1072129466444807
+  },
+  {
+   "rules": 2,
+   "sup": 0.5209979058306207
+  },
+  {
+   "rules": 3,
+   "sup": 0.07671468696151251
+  },
+  {
+   "rules": 4,
+   "sup": 0.030011958203489897
+  },
+  {
+   "rules": 5,
+   "sup": 0.0031456795515349967
+  },
+  {
+   "rules": 6,
+   "sup": 4.085620730620576e-14
+  }
+ ],
+ "tolerances": {
+  "0.01": {
+   "certified_free_minimum": 3,
+   "fixed_dictionary_minimum": 3,
+   "status": "CERTIFIED",
+   "attempts": [
+    {
+     "rules": 5,
+     "sampled_error": 0.0031456795515349967,
+     "certificate": {
+      "status": "CERTIFIED",
+      "seconds": 0.6930798440007493,
+      "tolerance": "1/100",
+      "upper_bound": "5377527344143234435184874799989370302913471695230919776167/803469022129495137770981046170581301261101496891396417650688",
+      "leaves": 32
+     },
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.33308555305860804,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.1987443443013457,
+      "centers_outside_domain": 0
+     }
+    }
+   ],
+   "rules": 5,
+   "certified_upper": "5377527344143234435184874799989370302913471695230919776167/803469022129495137770981046170581301261101496891396417650688",
+   "model": {
+    "dimension": 1,
+    "shapes": [
+     {
+      "center": [
+       "0"
+      ],
+      "precision": [
+       [
+        "9"
+       ]
+      ]
+     },
+     {
+      "center": [
+       "1/5"
+      ],
+      "precision": [
+       [
+        "9"
+       ]
+      ]
+     },
+     {
+      "center": [
+       "3/5"
+      ],
+      "precision": [
+       [
+        "9"
+       ]
+      ]
+     },
+     {
+      "center": [
+       "4/5"
+      ],
+      "precision": [
+       [
+        "9"
+       ]
+      ]
+     },
+     {
+      "center": [
+       "1"
+      ],
+      "precision": [
+       [
+        "9"
+       ]
+      ]
+     }
+    ],
+    "weights": [
+     "1",
+     "1",
+     "1",
+     "1",
+     "1"
+    ],
+    "consequents": [
+     [
+      "33556354871219/250000000000000",
+      "406916781874489/10000000000000000"
+     ],
+     [
+      "162995731270613/2500000000000000",
+      "1947248134303/40000000000000"
+     ],
+     [
+      "727242194308993/10000000000000000",
+      "273754780257571/10000000000000000"
+     ],
+     [
+      "59722809773373/500000000000000",
+      "796444585126349/10000000000000000"
+     ],
+     [
+      "-393412485628947/10000000000000000",
+      "-475419162876717/100000000000000000"
+     ]
+    ]
+   },
+   "indicators": {
+    "rules": 5,
+    "min_peak_normalized_firing": 0.33308555305860804,
+    "rules_never_dominant": 0,
+    "max_consequent_over_frozen_bound": 1.1987443443013457,
+    "centers_outside_domain": 0
+   },
+   "excess_over_certified_minimum": 2
+  },
+  "0.02": {
+   "certified_free_minimum": 3,
+   "fixed_dictionary_minimum": 3,
+   "status": "CERTIFIED",
+   "attempts": [
+    {
+     "rules": 5,
+     "sampled_error": 0.0031456795515349967,
+     "certificate": {
+      "status": "CERTIFIED",
+      "seconds": 0.5930803230730817,
+      "tolerance": "1/50",
+      "upper_bound": "3840701186338037254286429976487545362713298509777415987047/200867255532373784442745261542645325315275374222849104412672",
+      "leaves": 25
+     },
+     "indicators": {
+      "rules": 5,
+      "min_peak_normalized_firing": 0.33308555305860804,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.1987443443013457,
+      "centers_outside_domain": 0
+     }
+    }
+   ],
+   "rules": 5,
+   "certified_upper": "3840701186338037254286429976487545362713298509777415987047/200867255532373784442745261542645325315275374222849104412672",
+   "model": {
+    "dimension": 1,
+    "shapes": [
+     {
+      "center": [
+       "0"
+      ],
+      "precision": [
+       [
+        "9"
+       ]
+      ]
+     },
+     {
+      "center": [
+       "1/5"
+      ],
+      "precision": [
+       [
+        "9"
+       ]
+      ]
+     },
+     {
+      "center": [
+       "3/5"
+      ],
+      "precision": [
+       [
+        "9"
+       ]
+      ]
+     },
+     {
+      "center": [
+       "4/5"
+      ],
+      "precision": [
+       [
+        "9"
+       ]
+      ]
+     },
+     {
+      "center": [
+       "1"
+      ],
+      "precision": [
+       [
+        "9"
+       ]
+      ]
+     }
+    ],
+    "weights": [
+     "1",
+     "1",
+     "1",
+     "1",
+     "1"
+    ],
+    "consequents": [
+     [
+      "33556354871219/250000000000000",
+      "406916781874489/10000000000000000"
+     ],
+     [
+      "162995731270613/2500000000000000",
+      "1947248134303/40000000000000"
+     ],
+     [
+      "727242194308993/10000000000000000",
+      "273754780257571/10000000000000000"
+     ],
+     [
+      "59722809773373/500000000000000",
+      "796444585126349/10000000000000000"
+     ],
+     [
+      "-393412485628947/10000000000000000",
+      "-475419162876717/100000000000000000"
+     ]
+    ]
+   },
+   "indicators": {
+    "rules": 5,
+    "min_peak_normalized_firing": 0.33308555305860804,
+    "rules_never_dominant": 0,
+    "max_consequent_over_frozen_bound": 1.1987443443013457,
+    "centers_outside_domain": 0
+   },
+   "excess_over_certified_minimum": 2
+  },
+  "0.05": {
+   "certified_free_minimum": 3,
+   "fixed_dictionary_minimum": 3,
+   "status": "CERTIFIED",
+   "attempts": [
+    {
+     "rules": 4,
+     "sampled_error": 0.030011958203489897,
+     "certificate": {
+      "status": "CERTIFIED",
+      "seconds": 0.39924824703484774,
+      "tolerance": "1/20",
+      "upper_bound": "572385511058007364864807419430620018017509243198518652645/12554203470773361527671578846415332832204710888928069025792",
+      "leaves": 16
+     },
+     "indicators": {
+      "rules": 4,
+      "min_peak_normalized_firing": 0.35553639972071027,
+      "rules_never_dominant": 0,
+      "max_consequent_over_frozen_bound": 1.2761466612510963,
+      "centers_outside_domain": 0
+     }
+    }
+   ],
+   "rules": 4,
+   "certified_upper": "572385511058007364864807419430620018017509243198518652645/12554203470773361527671578846415332832204710888928069025792",
+   "model": {
+    "dimension": 1,
+    "shapes": [
+     {
+      "center": [
+       "1/5"
+      ],
+      "precision": [
+       [
+        "9"
+       ]
+      ]
+     },
+     {
+      "center": [
+       "3/5"
+      ],
+      "precision": [
+       [
+        "9"
+       ]
+      ]
+     },
+     {
+      "center": [
+       "4/5"
+      ],
+      "precision": [
+       [
+        "9"
+       ]
+      ]
+     },
+     {
+      "center": [
+       "1"
+      ],
+      "precision": [
+       [
+        "9"
+       ]
+      ]
+     }
+    ],
+    "weights": [
+     "1",
+     "1",
+     "1",
+     "1"
+    ],
+    "consequents": [
+     [
+      "112018645639077/1000000000000000",
+      "443498737548383/10000000000000000"
+     ],
+     [
+      "364381469511999/10000000000000000",
+      "173724247009929/5000000000000000"
+     ],
+     [
+      "162392161818719/1000000000000000",
+      "88573578606879/1250000000000000"
+     ],
+     [
+      "-299479406328279/5000000000000000",
+      "-125723255911519/250000000000000000"
+     ]
+    ]
+   },
+   "indicators": {
+    "rules": 4,
+    "min_peak_normalized_firing": 0.35553639972071027,
+    "rules_never_dominant": 0,
+    "max_consequent_over_frozen_bound": 1.2761466612510963,
+    "centers_outside_domain": 0
+   },
+   "excess_over_certified_minimum": 1
+  }
+ },
+ "seconds": 1.7222437859745696
+}

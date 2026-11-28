@@ -1,0 +1,9 @@
+{
+  "REVIEW_GUIDE.md": "73a9f8de69cc189583cbae97746a19da448d5dd2e7591da3d61a0d626a65bf94",
+  "research/free_gate_cost/oscillation_pilot/README.md": "1ff0c02c1569db45e174ff2b304475571c21fa6616a2c9ac2ac8d26f9b00ed24",
+  "research/free_gate_cost/oscillation_pilot/run.py": "9142ff9600dbb7828b1cc04b1deb0063a936736094b04bc351318f9b558adde2",
+  "research/free_gate_cost/oscillation_pilot/results.json": "6712ff7326e1b19f1ecfd164fbfef55be03b24305a611bdb06a4a9c7a7b7628c",
+  "research/free_gate_cost/partition_pilot.py": "eeea247dfa3975d80ef378ebe55a0e673df3347347f7d532f17d0bb74a5fb40c",
+  "research/free_gate_cost/revision/results/20261129_partition/pilot.json": "230386459804cc715cfd44dba9d90078d6a517f4aa0a6e817e0f0dac2b47a26e",
+  "research/free_gate_cost/revision/results/20261129_partition/certified.json": "4dbd40093b66bbcc8d4f9ec4949b8c964c081719f1f60c708ea5cde8285094ea"
+}

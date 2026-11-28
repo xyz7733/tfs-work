@@ -1,0 +1,2 @@
+# Preserve exact bytes: the sealed package is verified by SHA-256.
+* -text

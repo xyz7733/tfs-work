@@ -1,0 +1,32 @@
+[
+  {
+    "filename": "ancf_9x5_0884od_4018.txt",
+    "url": "https://m-selig.ae.illinois.edu/props/volume-3/data/ancf_9x5_0884od_4018.txt",
+    "sha256": "e6ef876279e932b8fe5a7db85b8b781cc2f6e63a6dcfd5964e873e060a6ded8f"
+  },
+  {
+    "filename": "ancf_9x5_0885od_5031.txt",
+    "url": "https://m-selig.ae.illinois.edu/props/volume-3/data/ancf_9x5_0885od_5031.txt",
+    "sha256": "0ffeb15c0630f6889a2e6600b861a321158cb26241386e18b1126b96473aa88a"
+  },
+  {
+    "filename": "ancf_9x5_0887od_6010.txt",
+    "url": "https://m-selig.ae.illinois.edu/props/volume-3/data/ancf_9x5_0887od_6010.txt",
+    "sha256": "c5ab31ac48d9ca57591d16e3ef0cdd06c7f3d52b0709bb3519b521f2ab044c14"
+  },
+  {
+    "filename": "apc29ff_9x5_kt1026_4007.txt",
+    "url": "https://m-selig.ae.illinois.edu/props/volume-1/data/apc29ff_9x5_kt1026_4007.txt",
+    "sha256": "82554470cfc4d4f426d6e775fa76a5436d599f7290474cdbf3cf3c4b8620a31b"
+  },
+  {
+    "filename": "apc29ff_9x5_kt1029_6014.txt",
+    "url": "https://m-selig.ae.illinois.edu/props/volume-1/data/apc29ff_9x5_kt1029_6014.txt",
+    "sha256": "c0333e109beedad885ba3be9a326c68c3b8be585678b8908e1423d8eef460f26"
+  },
+  {
+    "filename": "apc29ff_9x5_kt1031_6917.txt",
+    "url": "https://m-selig.ae.illinois.edu/props/volume-1/data/apc29ff_9x5_kt1031_6917.txt",
+    "sha256": "9e8b6a1a3cf4a14cb452272234198d26ebf3926b3e17a083273aed1e92c71591"
+  }
+]

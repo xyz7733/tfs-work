@@ -1,0 +1,57 @@
+{
+ "case": "uiuc_06_apc29ff_9x5_kt1031_6917",
+ "method": "svd_rank",
+ "sampled_error_by_rules": [
+  {
+   "rules": 1,
+   "sup": 1.7551403079004617
+  },
+  {
+   "rules": 2,
+   "sup": 0.3196460629137965
+  },
+  {
+   "rules": 3,
+   "sup": 0.14274203176278455
+  },
+  {
+   "rules": 4,
+   "sup": 0.014511427932447973
+  },
+  {
+   "rules": 5,
+   "sup": 0.00045541426607864643
+  },
+  {
+   "rules": 6,
+   "sup": 1.2878587085651816e-14
+  }
+ ],
+ "tolerances": {
+  "0.01": {
+   "certified_free_minimum": 3,
+   "fixed_dictionary_minimum": 3,
+   "status": "SAMPLED_ONLY",
+   "rules": 5,
+   "sampled_error": 0.00045541426607864643,
+   "excess_over_certified_minimum": 2
+  },
+  "0.02": {
+   "certified_free_minimum": 3,
+   "fixed_dictionary_minimum": 3,
+   "status": "SAMPLED_ONLY",
+   "rules": 4,
+   "sampled_error": 0.014511427932447973,
+   "excess_over_certified_minimum": 1
+  },
+  "0.05": {
+   "certified_free_minimum": 3,
+   "fixed_dictionary_minimum": 3,
+   "status": "SAMPLED_ONLY",
+   "rules": 4,
+   "sampled_error": 0.014511427932447973,
+   "excess_over_certified_minimum": 1
+  }
+ },
+ "seconds": 0.015044169034808874
+}

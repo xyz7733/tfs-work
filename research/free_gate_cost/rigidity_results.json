@@ -1,0 +1,31 @@
+{
+  "source": "results/uiuc_v6/evaluation/*.json; free_gaussian_ridge; folds[].diagnostics.model",
+  "arithmetic": "Exact rationals for restored binary64 centers, widths and consequent vectors",
+  "source_files": 30,
+  "sha256_filenames_and_file_digests": "ef738ee97770fda85008c0c702a55b8a1b6a1e8e0bd8ac16ecb1c7d0c9a86fda",
+  "digest_encoding": "Concatenate sorted basenames encoded in UTF-8, each followed by NUL and raw SHA-256 bytes.",
+  "distinct_shape_and_consequent_tuples": 1740,
+  "selected_fold_models": 1740,
+  "by_rule_count": {
+    "2": {
+      "models": 435,
+      "all_chord_directions_distinct": 435,
+      "all_rigidity_hypotheses_satisfied": 435
+    },
+    "3": {
+      "models": 435,
+      "all_chord_directions_distinct": 435,
+      "all_rigidity_hypotheses_satisfied": 435
+    },
+    "4": {
+      "models": 435,
+      "all_chord_directions_distinct": 435,
+      "all_rigidity_hypotheses_satisfied": 435
+    },
+    "6": {
+      "models": 435,
+      "all_chord_directions_distinct": 435,
+      "all_rigidity_hypotheses_satisfied": 435
+    }
+  }
+}

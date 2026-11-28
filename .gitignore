@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+research/shared_budget/data/uiuc/*.txt
